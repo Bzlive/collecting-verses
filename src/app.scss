@@ -1,0 +1,9 @@
+@tailwind components;
+@tailwind utilities;
+
+@import './styles/index.scss';
+
+page {
+  background-color: #f8f8f8;
+  color: #0b1729;
+}
